@@ -41,7 +41,7 @@ namespace Task_4_1
 
         public void PrintInfo()
         {
-            Console.WriteLine($"Картка №{CardNumber,-4} | Баланс: {Money,6} грн | Куплено товарів: {ItemsBought,2} | Витрачено: {MoneySpent,6} грн");
+            Console.WriteLine($"Картка №{CardNumber,-4}   Баланс: {Money,6} грн   Куплено товарів: {ItemsBought,2}   Витрачено: {MoneySpent,6} грн");
         }
     }
 
@@ -69,7 +69,7 @@ namespace Task_4_1
             Console.WriteLine($"\n {title} ");
             foreach (Product p in products)
             {
-                Console.WriteLine($"{p.Name,-15} | Ціна: {p.Price,5} грн | Залишок: {p.Quantity} шт.");
+                Console.WriteLine($"{p.Name,-15}   Ціна: {p.Price,5} грн   Залишок: {p.Quantity} шт.");
             }
         }
 
